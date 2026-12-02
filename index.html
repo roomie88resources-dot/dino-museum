@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hall of Giants — Dinosaurs in the World's Museums</title>
+  <meta name="description" content="A walk through famous dinosaur specimens on display in natural history museums around the world, with real museum photographs.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🦴</text></svg>">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top">Hall <em>of</em> Giants</a>
+    <nav>
+      <a href="#exhibits">Exhibits</a>
+      <a href="#timeline">Timeline</a>
+      <a href="#credits">Photo credits</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <img src="images/trex.jpg" alt="Sue, the Tyrannosaurus rex skeleton, in Stanley Field Hall at the Field Museum, Chicago" class="hero-img">
+      <div class="hero-shade"></div>
+      <div class="hero-text">
+        <p class="eyebrow">A virtual gallery of real fossils</p>
+        <h1>Walk among the<br>giants of deep time</h1>
+        <p class="lede">Nine famous dinosaur specimens, photographed where they stand today — in the great natural history museums of Chicago, London, Berlin, Paris, Boston, Glasgow and Washington.</p>
+        <a class="btn" href="#exhibits">Enter the gallery</a>
+      </div>
+      <p class="hero-caption">Sue the <i>T. rex</i>, Field Museum, Chicago · <a href="#credits">Photo: Joyofmuseums, CC BY-SA 4.0</a></p>
+    </section>
+
+    <section class="stats">
+      <div><strong>165</strong><span>million years dinosaurs ruled</span></div>
+      <div><strong>9</strong><span>specimens on display</span></div>
+      <div><strong>7</strong><span>museums across 4 countries</span></div>
+      <div><strong>13.3 m</strong><span>tallest mounted skeleton</span></div>
+    </section>
+
+    <section id="exhibits" class="exhibits">
+      <div class="section-head">
+        <p class="eyebrow">The collection</p>
+        <h2>Exhibits</h2>
+        <div class="filters" role="group" aria-label="Filter by period">
+          <button class="chip active" data-filter="all">All periods</button>
+          <button class="chip" data-filter="jurassic">Jurassic</button>
+          <button class="chip" data-filter="cretaceous">Cretaceous</button>
+        </div>
+      </div>
+      <div class="grid" id="grid"></div>
+    </section>
+
+    <section id="timeline" class="timeline">
+      <div class="section-head">
+        <p class="eyebrow">Mesozoic Era</p>
+        <h2>When they lived</h2>
+      </div>
+      <div class="tl-row"><span></span><div class="bar">
+        <div class="period triassic"><span>Triassic</span><small>252–201 Ma</small></div>
+        <div class="period jurassic"><span>Jurassic</span><small>201–145 Ma</small></div>
+        <div class="period cretaceous"><span>Cretaceous</span><small>145–66 Ma</small></div>
+      </div></div>
+      <div class="markers" id="markers"></div>
+      <p class="note">Ma = millions of years ago. Dots show roughly when each exhibited species lived. The non-avian dinosaurs vanished 66 million years ago — but birds, which evolved from small feathered dinosaurs close to <i>Archaeopteryx</i>, are still with us.</p>
+    </section>
+
+    <section id="credits" class="credits">
+      <div class="section-head">
+        <p class="eyebrow">With thanks</p>
+        <h2>Photo credits</h2>
+        <p class="sub">All photographs come from Wikimedia Commons and are used under the licences listed. Click a title to see the original file.</p>
+      </div>
+      <ol id="credit-list"></ol>
+    </section>
+  </main>
+
+  <footer>
+    <p>Hall of Giants is an independent educational page and is not affiliated with any of the museums shown. Plan a visit and see these fossils in person.</p>
+  </footer>
+
+  <dialog id="lightbox">
+    <button class="close" aria-label="Close">×</button>
+    <img alt="">
+    <div class="lb-text"></div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>

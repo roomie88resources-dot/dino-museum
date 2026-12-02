@@ -1,0 +1,65 @@
+{
+  "trex": {
+    "title": "Sue - Tyrannosaurus Rex Dinosaur - Field Museum of Natural History, Chicago by Joy of Museums.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Sue_-_Tyrannosaurus_Rex_Dinosaur_-_Field_Museum_of_Natural_History,_Chicago_by_Joy_of_Museums.jpg",
+    "artist": "Joyofmuseums",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "triceratops": {
+    "title": "Triceratops from Boston Museum of Science.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Triceratops_from_Boston_Museum_of_Science.jpg",
+    "artist": "Balise42",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "stegosaurus": {
+    "title": "Sophie the Stegosaurus stenops of the Natural History Museum, London.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Sophie_the_Stegosaurus_stenops_of_the_Natural_History_Museum,_London.jpg",
+    "artist": "APK",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "giraffatitan": {
+    "title": "Berlin - Museum für Naturkunde - Brachiosaurus brancai.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Berlin_-_Museum_f%C3%BCr_Naturkunde_-_Brachiosaurus_brancai.jpg",
+    "artist": "Raimond Spekking",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "diplodocus": {
+    "title": "Dippy the Diplodocus carnegii on tour at Kelvingrove Art Gallery and Museum in 2019.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Dippy_the_Diplodocus_carnegii_on_tour_at_Kelvingrove_Art_Gallery_and_Museum_in_2019.jpg",
+    "artist": "dave souza",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "archaeopteryx": {
+    "title": "Archaeopteryx lithographica (Berlin specimen).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Archaeopteryx_lithographica_(Berlin_specimen).jpg",
+    "artist": "H. Raab (User: Vesta)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "allosaurus": {
+    "title": "Allosaurus fragilis moulage MNHN paleontologie 1.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Allosaurus_fragilis_moulage_MNHN_paleontologie_1.JPG",
+    "artist": "Jebulon",
+    "license": "Public domain",
+    "licenseUrl": null
+  },
+  "spinosaurus": {
+    "title": "Spinosaurus Skeleton Cast at the National Geographic Museum.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Spinosaurus_Skeleton_Cast_at_the_National_Geographic_Museum.jpg",
+    "artist": "Ryan Somma",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "parasaurolophus": {
+    "title": "Parasaurolophus cyrtocristatus.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Parasaurolophus_cyrtocristatus.jpg",
+    "artist": "Lisa Andres from Riverside, USA",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  }
+}
